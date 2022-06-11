@@ -1,7 +1,7 @@
 # Introduction
 
 While being an extremely small library, keen is designed to provide full control over how it works.  
-To achieve, a complete abstraction layer and composed of few classes described here.
+To achieve this, a complete abstraction layer composed of few classes is described here.
 
 ## Subscription
 
