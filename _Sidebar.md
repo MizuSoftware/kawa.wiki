@@ -1,3 +1,3 @@
 - [Home](https://github.com/MizuWtf/keen/wiki)
-- Abstraction layer
+- [Abstraction layer](https://github.com/MizuWtf/keen/wiki/Abstraction-layer)
 - DSL implementation usage
