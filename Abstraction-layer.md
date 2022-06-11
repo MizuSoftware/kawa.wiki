@@ -13,8 +13,10 @@ Compilation inlining, JIT inlining, ASM... All these features result in major pe
 
 ## Listener
 
-A `Listener` is an object that associates event topics to a list subscriptions. `Listener`s are not used by buses, they can be seen as "subscription holders"
+A `Listener` is an object that associates event topics to a list subscriptions. `Listener`s are only for registration purposes, they can be seen as "subscription holders" and are not stored by buses.
+
+Once again, many way to represent listeners are possible: Classes, instantiated by builders...
 
 ## Bus
 
-A `Bus` is an object used to actually publish events and allow subscriptions to consume them.  
+A `Bus` is an object used to actually publish events and allow subscriptions to consume them.
