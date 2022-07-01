@@ -1,3 +1,3 @@
-Welcome to the keen wiki!
+Hi! Welcome to the **Kawa** Wiki.
 
-After reading this wiki, you will be able to fully understand the library and use it.
+Here is all you need to know to fully understand how to use the library - and the way it works if you'd like to.
