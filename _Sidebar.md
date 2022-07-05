@@ -1,3 +1,3 @@
 - [Home](https://github.com/MizuWtf/keen/wiki)
 - [Abstraction layer](https://github.com/MizuWtf/keen/wiki/Abstraction-layer)
-- DSL implementation usage
+- [Kotlin usage](https://github.com/MizuWtf/keen/wiki/Kotlin-usage)
