@@ -1,7 +1,7 @@
 Kawa was designed to be used within Kotlin projects. So the `kotlin-listener-dsl` artifact provides a small yet complete DSL to use for creating listeners. Here is how to make it work.
 
 
-# Instancing an event bus
+## Instancing an event bus
 
 There isn't any simpler than instancing an event bus. An optimized Kawa implementation example is available as the `optimized-bus` artifact, which is production-ready. After importing it, you can use it as such:
 
@@ -14,7 +14,7 @@ fun main() {
 ```
 
 
-# Creating, registering and removing listeners
+## Creating, registering and removing listeners
 
 To create a listener, you can use the `listener` DSL function as such:
 
@@ -55,7 +55,7 @@ fun main() {
 If however you would like your listener to be removed from this bus, you can always use the `Bus#removeListener(Listener)` method!
 
 
-# Publishing to the event bus
+## Publishing to the event bus
 
 Now that you've got yourself an event bus along with a listener, you can publish events to it. The hardest part to understand is that a listener only gets its definition called when an object matching the listener's type is published to the bus. Yeah. Here's how to do it:
 
